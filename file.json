@@ -1,0 +1,162 @@
+[
+    {
+        "id": 1,
+        "title": "Song One",
+        "description": "Description",
+        "image": "music images/one bottle down.jpg",
+        "audio": "music/'One Bottle Down' Full Song with LYRICS  Yo Yo Honey Singh  T-SERIES - T-Series.mp3",
+        "duration": "3:16"
+    },
+    {
+        "id": 2,
+        "title": "Song Two",
+        "description": "Description",
+        "image": "music images/breakup ji party.jpg",
+        "audio": "music/Aaj maine breakup ki party rakh li hai ( Honey singh ) new song..... - Royal music entertainment.mp3",
+        "duration": "3:25"
+    },
+    {
+        "id": 3,
+        "title": "Song Three",
+        "description": "Description",
+        "image": "music images/afghan jalebi.jpg",
+        "audio": "music/Afghan Jalebi (Film Version) Lyrics  Phantom  Saif Ali Khan  Katrina Kaif  Pritam  - T-Series.mp3",
+        "duration": "3:44"
+    },
+    {
+        "id": 4,
+        "title": "Song Four",
+        "description": "Description",
+        "image": "music images/angraji beat.jpg",
+        "audio": "music/ANGREJI BEAT [OFFICIAL VIDEO] - YO YO HONEY SINGH FT. GIPPY GREWAL - INTERNATIONAL VILLAGER (IV) - Moviebox Record Label.mp3",
+        "duration": "4:35"
+    },
+    {
+        "id": 5,
+        "title": "Song Five",
+        "description": "Description",
+        "image": "music images/bismil.jpg",
+        "audio": "music/Bismil (Official Video) Haider  Shahid Kapoor  Shraddha Kapoor  Sukhwinder Singh Vishal Bhardwaj - Times Music.mp3",
+        "duration": "2:06"
+    },
+    {
+        "id": 6,
+        "title": "Song Six",
+        "description": "Description",
+        "image": "music images/blue eyes.jpg",
+        "audio": "music/Blue Eyes Full Video Song Yo Yo Honey Singh  Blockbuster Song Of 2013 - T-Series.mp3",
+        "duration": "4:02"
+    },
+    {
+        "id": 7,
+        "title": "Song Seven",
+        "description": "Description",
+        "image": "music images/brown rang.jpg",
+        "audio": "music/BROWN RANG - YO YO HONEY SINGH (OFFICIAL MUSIC VIDEO) - INTERNATIONAL VILLAGER - Moviebox Record Label.mp3",
+        "duration": "3:06"
+    },
+    {
+        "id": 8,
+        "title": "Song Eight",
+        "description": "Description",
+        "image": "music images/daku.jpg",
+        "audio": "music/DAKU  INDERPAL MOGA  CHANI NATTAN  NEW PUNJABI SONG  LATEST PUNJABI SONG 2022 Daku Ik number da - Chani Nattan.mp3",
+        "duration": "2:20"
+    },
+    {
+        "id": 9,
+        "title": "Song Nine",
+        "description": "Description",
+        "image": "music images/desi.jpg",
+        "audio": "music/Desi Desi Na Bolya Kar Chori Re  New Punjabi Song 2025  Boys Attitude Song  Raju Punjabi & KD - Sergey karimyat.mp3",
+        "duration": "5:04"
+    },
+    {
+        "id": 10,
+        "title": "Song Ten",
+        "description": "Description",
+        "image": "music images/amplyfire.jpg",
+        "audio": "music/Imran Khan - Amplifier (Official Music Video) - imrankhanworld.mp3",
+        "duration": "3:52"
+    },
+    {
+        "id": 11,
+        "title": "Song Eleven",
+        "description": "Description",
+        "image": "music images/satfsya.jpg",
+        "audio": "music/Imran Khan - Satisfya (Official Music Video) - imrankhanworld.mp3",
+        "duration": "3:05"
+    },
+    {
+        "id": 12,
+        "title": "Song Twelve",
+        "description": "Description",
+        "image": "music images/malhari.jpg",
+        "audio": "music/Malhari - 8K_4K Music Video  Ranveer Singh  Vishal Dadlani  Bajirao Mastani - Sony Music India.mp3",
+        "duration": "3:37"
+    },
+    {
+        "id": 13,
+        "title": "Song Thirteen",
+        "description": "Description",
+        "image": "music images/glory.jpg",
+        "audio": "music/MILLIONAIRE SONG (Full Video) YoYoHoneySingh  GLORY  BHUSHAN KUMAR - T-Series.mp3",
+        "duration": "3:29"
+    },
+    {
+        "id": 14,
+        "title": "Song Fourteen",
+        "description": "Description",
+        "image": "music images/party with boothnath.jpg",
+        "audio": "music/Party With The Bhoothnath Song (Official)  Bhoothnath Returns  Amitabh Bachchan, Yo Yo Honey Singh - T-Series.mp3",
+        "duration": "4:36"
+    },
+    {
+        "id": 15,
+        "title": "Song Fifteen",
+        "description": "Description",
+        "image": "music images/same beef.jpg",
+        "audio": "music/Same Beef Song  BOHEMIA  Ft. Sidhu Moose Wala  Byg Byrd  Punjabi Song  Rap Song  Music Video - YRF.mp3",
+        "duration": "4:22"
+    },
+    {
+        "id": 16,
+        "title": "Song Sixteen",
+        "description": "Description",
+        "image": "music images/sarkar.jpg",
+        "audio": "music/Sarkar  Jaura Phagwara (Official Video) Byg Byrd  Sarkar Ta Saadi Apni Ae - Jaura Phagwara.mp3",
+        "duration": "3:37"
+    },
+    {
+        "id": 17,
+        "title": "Song Seventeen",
+        "description": "Description",
+        "image": "music images/status.jpg",
+        "audio": "music/Status (Official Video) Khasa Aala Chahar  Anny Kathwar  New Haryanvi song 2025 - Dollar Music.mp3",
+        "duration": "3:14"
+    },
+    {
+        "id": 18,
+        "title": "Song Eighteen",
+        "description": "Description",
+        "image": "music images/villagers.jpg",
+        "audio": "music/SUMIT GOSWAMI  THE VILLAGERS  JERRY  SHINE  KIMAYA  YO MUSIC  LATEST HARYANVI SONG 2021 - Yo Music.mp3",
+        "duration": "3:13"
+    },
+    {
+        "id": 19,
+        "title": "Song Nineteen",
+        "description": "Description",
+        "image": "music images/we rolline.jpg",
+        "audio": "music/We Rollin (Official Audio) - Shubh - SHUBH.mp3",
+        "duration": "3:19"
+    },
+    {
+        "id": 20,
+        "title": "Song Twenty",
+        "description": "Description",
+        "image": "music images/yalgaar.jpg",
+        "audio": "music/YALGAAR - CARRYMINATI X Wily Frenzy - CarryMinati.mp3",
+        "duration": "3:14"
+    }
+]

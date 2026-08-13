@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Laif Ahmed's personal Spotify-style music player built with HTML, CSS, JavaScript and JSON.">
+    <meta name="author" content="Laif Ahmed">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <div class="app">
+
+        <aside
+            class="sidebar"
+            id="sidebar">
+
+            <div class="logo">
+
+                <i class="fa-brands fa-spotify"></i>
+
+                <span>
+                    SPORTIFY
+                </span>
+
+            </div>
+
+            <nav
+                class="main-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a
+                    href="#"
+                    class="nav-link active"
+                    id="homeLink"
+                >
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>
+                        Home
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="#"
+                    class="nav-link"
+                    id="searchLink">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <span>
+                        Search
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="#"
+                    class="nav-link"
+                    id="libraryLink">
+
+                    <i class="fa-solid fa-book"></i>
+
+                    <span>
+                        Your Library
+                    </span>
+
+                </a>
+
+            </nav>
+
+            <div class="playlist-navigation">
+
+                <h3>
+                    Your Library
+                </h3>
+
+                <button
+                    type="button"
+                    class="sidebar-button"
+                    id="createPlaylistButton">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    <span>
+                        Create Playlist
+                    </span>
+
+                </button>
+
+                <button
+                    type="button"
+                    class="sidebar-button"
+                    id="likedSongsButton">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    <span>
+                        Liked Songs
+                    </span>
+
+                </button>
+
+            </div>
+
+            <div class="sidebar-bottom">
+
+                <a href="#">
+                    Privacy
+                </a>
+
+                <a href="#">
+                    Terms
+                </a>
+
+            </div>
+
+
+        </aside>
+
+        <div
+            class="sidebar-overlay"
+            id="sidebarOverlay"
+        ></div>
+
+        <main class="main-content">
+
+            <header class="top-navbar">
+
+                <button
+                    type="button"
+                    class="menu-button"
+                    id="menuButton"
+                    aria-label="Open menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+                <div class="navigation-buttons">
+
+
+                    <button
+                        type="button"
+                        id="backButton"
+                        title="Go Back"
+                        aria-label="Go back">
+
+                        <i class="fa-solid fa-chevron-left"></i>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        id="forwardButton"
+                        title="Go Forward"
+                        aria-label="Go forward">
+
+                        <i class="fa-solid fa-chevron-right"></i>
+
+                    </button>
+
+
+                </div>
+
+                <div class="search-container">
+
+
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="What do you want to play?"
+                        autocomplete="off"
+                        aria-label="Search songs">
+
+
+                    <button
+                        type="button"
+                        id="clearSearch"
+                        title="Clear Search"
+                        aria-label="Clear search">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+
+                </div>
+
+                <div class="profile">
+
+
+                    <button
+                        type="button"
+                        id="profileButton"
+                        aria-label="Open profile"
+                    >
+
+
+                        <img
+                            src="WhatsApp Image 2026-07-14 at 3.12.08 AM.jpeg"
+                            alt="Laif Ahmed"
+                            class="profile-image">
+
+
+                        <span>
+                            Laif Ahmed
+                        </span>
+
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+
+                    </button>
+
+
+                </div>
+
+
+            </header>
+
+            <section
+                class="home-section"
+                id="homeSection">
+
+                <section class="hero">
+
+
+                    <div class="hero-content">
+
+
+                        <p class="hero-small-text">
+                            YOUR PERSONAL MUSIC PLAYER
+                        </p>
+
+
+                        <h1>
+
+                            Welcome to your
+
+                            <span>
+                                Music World
+                            </span>
+
+                        </h1>
+
+
+                        <p>
+
+                            Listen to your favorite songs and enjoy
+                            your own personal Spotify-style music player.
+
+                        </p>
+
+
+                        <button
+                            type="button"
+                            class="hero-button"
+                            id="startListening">
+
+                            <i class="fa-solid fa-play"></i>
+
+                            <span>
+                                Start Listening
+                            </span>
+
+                        </button>
+
+
+                    </div>
+
+
+                </section>
+
+                <section
+                    class="music-section"
+                    id="musicSection">
+
+                    <div class="section-header">
+
+
+                        <div>
+
+                            <p class="section-subtitle">
+                                YOUR MUSIC
+                            </p>
+
+                            <h2>
+                                All Songs
+                            </h2>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            id="showAllSongs">
+
+                            Show All
+
+                        </button>
+
+                    </div>
+
+                    <div
+                        class="cards"
+                        id="cards">
+
+                    </div>
+
+
+                </section>
+
+                <section
+                    class="search-results-section"
+                    id="searchResultsSection"
+                >
+
+
+                    <div class="section-header">
+
+
+                        <div>
+
+                            <p class="section-subtitle">
+                                SEARCH
+                            </p>
+
+                            <h2>
+                                Search Results
+                            </h2>
+
+                        </div>
+
+
+                    </div>
+
+                    <div
+                        class="cards"
+                        id="searchResults">
+
+                    </div>
+
+
+                </section>
+
+
+                <section
+                    class="liked-section"
+                    id="likedSection"
+                >
+
+
+                    <div class="section-header">
+
+
+                        <div>
+
+                            <p class="section-subtitle">
+                                YOUR FAVORITES
+                            </p>
+
+                            <h2>
+                                Liked Songs
+                            </h2>
+
+                        </div>
+
+
+                    </div>
+
+                    <div
+                        class="cards"
+                        id="likedSongs">
+
+                    </div>
+
+
+                </section>
+
+                <section
+                    class="recent-section"
+                    id="recentSection"
+                >
+
+
+                    <div class="section-header">
+
+
+                        <div>
+
+                            <p class="section-subtitle">
+                                LISTEN AGAIN
+                            </p>
+
+                            <h2>
+                                Recently Played
+                            </h2>
+
+                        </div>
+
+
+                    </div>
+
+                    <div
+                        class="cards"
+                        id="recentSongs">
+
+                    </div>
+
+
+                </section>
+
+
+            </section>
+
+
+        </main>
+
+
+    </div>
+
+    <footer
+        class="music-player"
+        id="musicPlayer">
+
+        <div class="current-song">
+
+            <div class="current-song-image">
+
+
+                <img
+                    id="currentSongImage"
+                    src="music images/default.jpg"
+                    alt="Current song">
+
+
+            </div>
+
+            <div class="current-song-info">
+
+
+                <h4 id="currentSongTitle">
+                    No Song Playing
+                </h4>
+
+
+                <p id="currentSongArtist">
+                    Select a song
+                </p>
+
+
+            </div>
+
+            <button
+                type="button"
+                class="player-icon-button"
+                id="likeButton"
+                title="Like Song"
+                aria-label="Like song"
+            >
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+
+        </div>
+
+        <div class="player-center">
+
+            <div class="player-controls">
+
+                <button
+                    type="button"
+                    class="player-control"
+                    id="shuffleButton"
+                    title="Shuffle"
+                    aria-label="Shuffle">
+
+                    <i class="fa-solid fa-shuffle"></i>
+
+                </button>
+
+                <button
+                    type="button"
+                    class="player-control"
+                    id="previousButton"
+                    title="Previous Song"
+                    aria-label="Previous song">
+
+                    <i class="fa-solid fa-backward-step"></i>
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="play-pause-button"
+                    id="playPauseButton"
+                    title="Play"
+                    aria-label="Play or pause">
+
+                    <i class="fa-solid fa-play"></i>
+
+                </button>
+
+                <button
+                    type="button"
+                    class="player-control"
+                    id="nextButton"
+                    title="Next Song"
+                    aria-label="Next song"
+                >
+
+                    <i class="fa-solid fa-forward-step"></i>
+
+                </button>
+
+                <button
+                    type="button"
+                    class="player-control"
+                    id="repeatButton"
+                    title="Repeat"
+                    aria-label="Repeat"
+                >
+
+                    <i class="fa-solid fa-repeat"></i>
+
+                </button>
+
+
+            </div>
+
+            <div class="progress-container">
+
+
+                <span id="currentTime">
+                    0:00
+                </span>
+
+
+                <input
+                    type="range"
+                    id="progressBar"
+                    min="0"
+                    max="100"
+                    value="0"
+                    step="0.1"
+                    aria-label="Song progress"
+                >
+
+
+                <span id="duration">
+                    0:00
+                </span>
+
+
+            </div>
+
+
+        </div>
+
+        <div class="volume-controls">
+
+
+            <button
+                type="button"
+                class="player-icon-button"
+                id="queueButton"
+                title="Queue"
+                aria-label="Open queue"
+            >
+
+                <i class="fa-solid fa-list"></i>
+
+            </button>
+
+            <button
+                type="button"
+                class="player-icon-button"
+                id="muteButton"
+                title="Mute"
+                aria-label="Mute or unmute"
+            >
+
+                <i class="fa-solid fa-volume-high"></i>
+
+            </button>
+
+            <input
+                type="range"
+                id="volumeBar"
+                min="0"
+                max="1"
+                value="1"
+                step="0.01"
+                aria-label="Volume"
+            >
+
+
+        </div>
+
+
+    </footer>
+
+    <audio
+        id="audioPlayer"
+        preload="metadata"
+    ></audio>
+
+    <aside
+        class="queue-panel"
+        id="queuePanel"
+        aria-label="Playing queue">
+
+        <div class="queue-header">
+
+
+            <h2>
+                Playing Queue
+            </h2>
+
+
+            <button
+                type="button"
+                id="closeQueueButton"
+                aria-label="Close queue"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+        </div>
+
+        <div
+            class="queue-list"
+            id="queueList">
+
+        </div>
+
+
+    </aside>
+
+    <div
+        class="notification"
+        id="notification"
+        role="status"
+        aria-live="polite"
+    >
+
+
+        <i class="fa-solid fa-circle-check"></i>
+
+
+        <span id="notificationMessage">
+            Success
+        </span>
+
+
+    </div>
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+
+                <div class="footer-logo">
+
+                    <i class="fa-brands fa-spotify"></i>
+
+                    <span>
+                        Laif Music
+                    </span>
+
+                </div>
+
+
+                <p>
+
+                    A personal Spotify-style music player
+                    created by Laif Ahmed using HTML,
+                    CSS, JavaScript and JSON.
+
+                </p>
+
+
+            </div>
+
+            <div class="footer-column">
+
+
+                <h3>
+                    Project
+                </h3>
+
+
+                <a href="#">
+                    Home
+                </a>
+
+
+                <a href="#">
+                    All Songs
+                </a>
+
+
+                <a href="#">
+                    Liked Songs
+                </a>
+
+
+                <a href="#">
+                    Recently Played
+                </a>
+
+
+            </div>
+
+            <div class="footer-column">
+
+
+                <h3>
+                    Music
+                </h3>
+
+
+                <a href="#">
+                    Songs
+                </a>
+
+
+                <a href="#">
+                    Playlists
+                </a>
+
+
+                <a href="#">
+                    Favorites
+                </a>
+
+
+                <a href="#">
+                    Queue
+                </a>
+
+
+            </div>
+
+            <div class="footer-column">
+
+
+                <h3>
+                    Useful Links
+                </h3>
+
+
+                <a href="#">
+                    Support
+                </a>
+
+
+                <a href="#">
+                    Help Center
+                </a>
+
+
+                <a href="#">
+                    Privacy
+                </a>
+
+
+                <a href="#">
+                    Terms
+                </a>
+
+
+            </div>
+
+            <div class="footer-social">
+
+
+                <h3>
+                    Follow Me
+                </h3>
+
+
+                <div class="social-icons">
+
+
+                    <a
+                        href="#"
+                        aria-label="Facebook"
+                    >
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+
+                    <a
+                        href="#"
+                        aria-label="Instagram"
+                    >
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+
+                    <a
+                        href="#"
+                        aria-label="X"
+                    >
+
+                        <i class="fa-brands fa-x-twitter"></i>
+
+                    </a>
+
+
+                    <a
+                        href="#"
+                        aria-label="YouTube"
+                    >
+
+                        <i class="fa-brands fa-youtube"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom">
+
+
+            <div class="footer-links">
+
+
+                <a href="#">
+                    Legal
+                </a>
+
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+
+                <a href="#">
+                    Cookie Policy
+                </a>
+
+
+                <a href="#">
+                    Accessibility
+                </a>
+
+
+            </div>
+
+
+            <p>
+                © 2026 Laif Music. All rights reserved.
+            </p>
+
+
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
